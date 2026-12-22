@@ -21,7 +21,7 @@ fieldset{border:0;margin:0;padding:0}legend{font:600 20px var(--slab);padding:0 
 .fix b,.fix small{display:block}.fix b{font-weight:600}small{font-size:14px;color:var(--soft)}
 
 .tools{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:10px}.tools label{margin-right:2px}
-.tools select,.tools button{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:0 12px}.tools select{margin-right:auto}
+.tools select,.tools button{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:0 12px}.tools select{margin-right:auto;appearance:none;padding-right:40px;background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);background-position:calc(100% - 20px) 50%,calc(100% - 15px) 50%;background-size:5px 5px;background-repeat:no-repeat}
 .note{font-size:14px;color:var(--soft);margin:8px 0}
 .frame{height:540px;border:1px solid var(--line);border-radius:6px;overflow:hidden}.scroller{height:100%;overflow-y:auto;overscroll-behavior:contain}
 .head{display:flex;align-items:center;gap:10px;width:100%;border:0;text-align:left;padding:0 14px}
