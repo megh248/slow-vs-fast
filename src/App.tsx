@@ -143,9 +143,9 @@ export function App() {
         </section>
       </main>
 
-      <section className="band race">
+      <section className="band race" aria-labelledby="race-title">
         <div>
-          <h2>Race them on your device</h2>
+          <h2 id="race-title">Race them on your device</h2>
           <p>Opens and closes the same shelf six times in each version, then takes the middle time. No delays are added.</p>
           <button type="button" className="go" disabled={racing} onClick={() => void runRace()}>{racing ? 'Racing…' : race ? 'Race again' : 'Start the race'}</button>
         </div>
@@ -161,8 +161,8 @@ export function App() {
         </div>
       </section>
 
-      <section className="band why">
-        <h2>Why the slow version is slow</h2>
+      <section className="band why" aria-labelledby="why-title">
+        <h2 id="why-title">Why the slow version is slow</h2>
         <div className="code">
           <figure>
             <figcaption>Slow: the flag lives inside the data</figcaption>
@@ -181,6 +181,17 @@ setOpen(next);`}</code></pre>
         </div>
         <p className="try"><b>Try this:</b> start from Slow and switch on only “Memoise the shelves”. The number of books rendered doesn’t drop. Now add the Set.</p>
       </section>
+
+      <footer className="band site-foot">
+        <p>
+          Built by <a href="https://www.meghbuch.in">Megh Buch</a>, from a real fix that took a section from 3–4&nbsp;s to about 1&nbsp;s.
+        </p>
+        <nav aria-label="More from this project">
+          <a href="https://www.meghbuch.in/blog/accordion-3-4s-to-1s/">Read the write-up</a>
+          <a href="https://github.com/megh248/slow-vs-fast">Source on GitHub</a>
+          <a href="https://react-compiler-lab.vercel.app/">Next: React Compiler Lab</a>
+        </nav>
+      </footer>
     </>
   );
 }
