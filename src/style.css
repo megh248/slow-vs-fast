@@ -48,3 +48,6 @@ pre{margin:0 0 10px;padding:16px;background:var(--tint);overflow-x:auto;font:14p
 .site-foot{border-top:1px solid var(--line);color:var(--soft);display:flex;flex-wrap:wrap;gap:12px 32px;align-items:center;justify-content:space-between;padding-block:28px!important}
 .site-foot p{margin:0}.site-foot nav{display:flex;flex-wrap:wrap;gap:8px 20px}
 .site-foot a{color:var(--ink);text-underline-offset:3px}.site-foot a:hover{color:var(--stamp)}
+.tools select{appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%239a8580' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-position:right 16px center;background-size:12px 8px;background-repeat:no-repeat;padding-right:44px;cursor:pointer;padding-left:14px;font-weight:500;background-color:var(--bg)}
+.tools select:hover:not(:disabled){border-color:var(--soft)}
+.tools select:focus-visible{outline:3px solid var(--stamp);outline-offset:2px}
